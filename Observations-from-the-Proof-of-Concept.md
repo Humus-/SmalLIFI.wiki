@@ -14,5 +14,5 @@
 # Observations
 * Due to low sensitivity of the circuit,Signal is detected only when the transmitter is directly placed on top of the receiver 
 *  Serial Output at Putty window as "RX 1" otherwise as "RX 0" 
-* Closest to the Photodiode(90^ angle)          Serial output- "RX 1"                   Voltage ~ 3.34V
+* Closest to the Photodiode(90^ angle)          Serial output- "RX 1"                   Voltage ~ 3.34V  
 Far ( more than 20mm from the photodiode ~ 90^ angle)                  Serial output ~ "RX 0"    Voltage ~ <2.8V (decreasing rapidly with distance away from the photodiode). 
