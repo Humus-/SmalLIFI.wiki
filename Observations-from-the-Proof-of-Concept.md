@@ -7,6 +7,8 @@
 * Transmitter and Receiver on the same board
 * Transmitting a constant value of 1(ON) to focus more on the Receiver part of the circuit .as the Transmitter had already been tested in a separate setup.
 * Pin Diode(BPW34) for Light Detection, Sourced from pin 21(RB0) of PIC16f886.
+* A BPW34 P-I-N Diode acts a reverse biased photodiode which based on light falling upon it acts like a variable current source.
+* The LED which is incessantly glowing is approached slowly toward the photosensitive area of the photodiode.
 
 # Observations
 * Due to low sensitivity of the circuit,Signal is detected only when the transmitter is directly placed on top of the receiver 
