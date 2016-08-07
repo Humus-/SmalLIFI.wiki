@@ -1,8 +1,8 @@
 # Challenges:
 * Did not have 82k Resistor(82 amplification factor) .therefore we had to use 62 k Resistor ,thus reducing the sensitivity of the circuit(to a level that output was obtained only when LED was directly above the PIN diode)
 * Loose connections caused by breadboard
-* Didn't get the required output on Simulation due to limitations of software and unknown working conditions of the setup.
-
+* Didn't get the required output on Simulation(Proteus) due to limitations of software and unknown working conditions of the setup.
+* This model of Microchip Peripheral Interface controller PIC16f886 doesn't support concurrent situations,i.e transmission and reception cannot happen at the same time.So we have to first shine the light upon the photodiode then observe the Serial port.
 #Setup
 * Transmitter and Receiver on the same board
 * Transmitting a constant value of 1(ON) to focus more on the Receiver part of the circuit .as the Transmitter had already been tested in a separate setup.
