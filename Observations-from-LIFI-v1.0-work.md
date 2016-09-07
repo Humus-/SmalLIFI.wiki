@@ -33,4 +33,6 @@
 
 •	Sent “JAI HIND JAI BHARATH” string at Tx Side and checked for the same reception at the max speed of around 15KB/s(120Kb/s).
 
-#Result:  Achieved the required aim for Lifi v1.0 and finished all these on 24.08.16.
+#Result:  
+
+Achieved the required aim for Lifi v1.0 and finished all these on 24.08.16.
